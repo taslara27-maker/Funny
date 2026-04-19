@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>The Chaos Trio</title>
+	<style>
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			font-family: Arial, Helvetica, sans-serif;
+			background: linear-gradient(135deg, #ffd6e7, #d9d6ff, #d6fff0);
+			color: #222;
+			min-height: 100vh;
+		}
+
+		header {
+			text-align: center;
+			padding: 40px 20px 20px;
+		}
+
+		h1 {
+			margin: 0;
+			font-size: 2.6rem;
+		}
+
+		.subtitle {
+			margin-top: 10px;
+			font-size: 1.05rem;
+		}
+
+		.container {
+			width: min(1100px, 92%);
+			margin: 0 auto;
+			padding-bottom: 40px;
+		}
+
+		.hero-box {
+			background: rgba(255, 255, 255, 0.75);
+			border: 3px solid #222;
+			border-radius: 24px;
+			padding: 22px;
+			text-align: center;
+			box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+			margin-bottom: 28px;
+		}
+
+		.quote {
+			font-size: 1.3rem;
+			font-weight: bold;
+			margin-bottom: 16px;
+			min-height: 60px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		button {
+			border: none;
+			background: #222;
+			color: white;
+			padding: 13px 18px;
+			font-size: 1rem;
+			border-radius: 14px;
+			cursor: pointer;
+			transition: transform 0.15s ease;
+		}
+
+		button:hover {
+			transform: scale(1.04);
+		}
+
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+			gap: 22px;
+		}
+
+		.card {
+			background: rgba(255, 255, 255, 0.82);
+			border: 3px solid #222;
+			border-radius: 22px;
+			overflow: hidden;
+			box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+			transform: rotate(calc(var(--r) * 1deg));
+		}
+
+		.card img {
+			width: 100%;
+			height: 340px;
+			object-fit: cover;
+			display: block;
+			background: #eee;
+		}
+
+		.card-content {
+			padding: 18px;
+		}
+
+		.name {
+			font-size: 1.5rem;
+			font-weight: 800;
+			margin-bottom: 10px;
+		}
+
+		.tag {
+			display: inline-block;
+			background: #222;
+			color: white;
+			padding: 7px 11px;
+			border-radius: 999px;
+			font-size: 0.85rem;
+			margin-bottom: 12px;
+		}
+
+		.facts {
+			margin: 0;
+			padding-left: 18px;
+			line-height: 1.6;
+		}
+
+		.footer-box {
+			margin-top: 28px;
+			background: rgba(255, 255, 255, 0.75);
+			border: 3px dashed #222;
+			border-radius: 24px;
+			padding: 22px;
+			text-align: center;
+			font-size: 1.1rem;
+			font-weight: bold;
+		}
+
+		.small {
+			font-size: 0.9rem;
+			font-weight: normal;
+			margin-top: 10px;
+		}
+
+		@media (max-width: 600px) {
+			h1 {
+				font-size: 2rem;
+			}
+
+			.quote {
+				font-size: 1.1rem;
+			}
+
+			.card img {
+				height: 300px;
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<header>
+		<h1>✨ The Chaos Trio ✨</h1>
+		<div class="subtitle">Kai, Merve und Lara — offiziell zu lustig, um normal zu sein</div>
+	</header>
+	<main class="container">
+		<section class="hero-box">
+			<div class="quote" id="quote">
+				Willkommen auf der seriösesten Website des Internets. Leider sind wir nicht seriös.
+			</div>
+			<button onclick="newQuote()">Neuen Chaos-Spruch anzeigen</button>
+		</section>
+		<section class="grid">
+			<article class="card" style="--r:-2;">
+				<img src="kai.jpg" alt="Kai" />
+				<div class="card-content">
+					<div class="name">Kai</div>
+					<div class="tag">CEO of random energy</div>
+					<ul class="facts">
+						<li>Posiert, als hätte er gerade ein geheimes Side Quest gestartet.</li>
+						<li>Hat Snacks in der Hand und trotzdem die Aura eines Endbosses.</li>
+						<li>Wirkt ruhig, aber vermutlich komplett für Unsinn zu haben.</li>
+					</ul>
+				</div>
+			</article>
+			<article class="card" style="--r:2;">
+				<img src="merve.jpg" alt="Merve" />
+				<div class="card-content">
+					<div class="name">Merve</div>
+					<div class="tag">tiny but dangerous</div>
+					<ul class="facts">
+						<li>Schaut in die Kamera, als wüsste sie bereits alles.</li>
+						<li>Die Art von Person, die mit einem Blick alles kommentiert.</li>
+						<li>Versteckt Chaos hinter absoluter Main-Character-Energie.</li>
+					</ul>
+				</div>
+			</article>
+			<article class="card" style="--r:-1;">
+				<img src="lara.jpg" alt="Lara" />
+				<div class="card-content">
+					<div class="name">Lara</div>
+					<div class="tag">certified chaos queen</div>
+					<ul class="facts">
+						<li>Dieses Gesicht sagt: „Ich war's vielleicht. Vielleicht auch nicht.“</li>
+						<li>Zu viel Energie für ein einziges Foto.</li>
+						<li>Lebender Beweis, dass Chaos und Charme zusammenpassen.</li>
+					</ul>
+				</div>
+			</article>
+		</section>
+		<section class="footer-box">
+			Freundschaftslevel: peinlich, laut, lustig und trotzdem elite.
+			<div class="small">
+				Diese Website wurde mit sehr viel Humor und sehr wenig Ernst erstellt.
+			</div>
+		</section>
+	</main>
+	<script>
+		const quotes = [
+			"Willkommen auf der seriösesten Website des Internets. Leider sind wir nicht seriös.",
+			"Drei Leute, null Normalität.",
+			"Kai bringt die Vibes, Merve bringt den Blick, Lara bringt das Chaos.",
+			"Diese Freundschaft ist ein Full-Time-Comedy-Programm.",
+			"Wenn Unsinn eine Gruppe wäre, dann diese hier.",
+			"Zu ikonisch für ein normales Gruppenfoto.",
+			"Eine Gruppe, drei Persönlichkeiten, hundert komische Momente.",
+			"Offiziell zusammengehalten von Chaos, Memes und Zufall."
+		];
+
+		function newQuote() {
+			const random = Math.floor(Math.random() * quotes.length);
+			document.getElementById("quote").textContent = quotes[random];
+		}
+	</script>
+</body>
+
+</html>
